@@ -24,5 +24,5 @@ learning models cheaper to run rather than just more accurate.
 <!-- TODO (yours to fill, I won't guess at these):
      - a line about what you're looking for: research? industry? open source?
      - contact: email is public on your profile already; add LinkedIn if you want it
-     - a personal site URL once Personal_Site is deployed
+     - a personal site URL, if you put one up
 -->
